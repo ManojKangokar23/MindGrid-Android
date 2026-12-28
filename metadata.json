@@ -1,0 +1,6 @@
+{
+  "name": "MindGrid",
+  "description": "Offline intelligent brain-training Android application with five cognitive games, adaptive on-device AI, Room persistence, analytics, and daily challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

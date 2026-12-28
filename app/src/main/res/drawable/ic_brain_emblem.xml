@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="#1A06B6D4"
+        android:pathData="M48,6A42,42 0,1 1,47.9 6Z" />
+    <!-- Outer MindGrid brain hexagon frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M48,18 L24,31 L24,59 L48,74 L48,18 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M48,18 L72,31 L72,59 L48,74" />
+    <!-- Internal isometric grid lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M24,45 L48,32 M36,24.5 L36,66.5 M24,45 L48,58" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M72,45 L48,32 M60,24.5 L60,66.5 M72,45 L48,58" />
+    <!-- Neural grid nodes -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M36,38.5m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0M36,51.5m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M60,38.5m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0M60,51.5m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M48,32m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0M48,58m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0" />
+</vector>

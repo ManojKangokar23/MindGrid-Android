@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Strictly Offline: only vibration for tactile feedback and local notifications permission -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name="com.brainarena.app.BrainArenaApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BrainArena">
+
+        <activity
+            android:name="com.brainarena.app.activities.SplashActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.BrainArena.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.brainarena.app.activities.OnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.brainarena.app.activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.brainarena.app.activities.GuestEntryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.brainarena.app.activities.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.GameResultsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.AssessmentActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.GameHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.AchievementsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.activities.SettingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.brainarena.app.activities.AboutActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.brainarena.app.games.memorymatrix.MemoryMatrixActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.games.numbermaster.NumberMasterActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.games.reactionrush.ReactionRushActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.games.focuschallenge.FocusChallengeActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name="com.brainarena.app.games.mathsprint.MathSprintActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"
+                tools:node="remove" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">MindGrid</string>
+    <string name="app_subtitle">Intelligent Brain Training</string>
+    <string name="offline_badge">100% Offline • On-Device AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_training">Training</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Train Five Core Skills</string>
+    <string name="onboarding_desc_1">Sharpen Visual Memory, Logical Reasoning, Reaction Speed, Concentration, and Numerical Ability through crisp 2D games.</string>
+    <string name="onboarding_title_2">On-Device Adaptive AI</string>
+    <string name="onboarding_desc_2">Your local intelligence engine analyzes accuracy, speed, and recent trends to adjust challenge difficulty smoothly.</string>
+    <string name="onboarding_title_3">Completely Offline &amp; Private</string>
+    <string name="onboarding_desc_3">All scores, daily routines, assessments, and achievements stay securely in your device SQLite database—zero internet needed.</string>
+
+    <!-- Auth & Guest -->
+    <string name="auth_welcome_title">Welcome to MindGrid</string>
+    <string name="auth_login_title">Sign In Locally</string>
+    <string name="auth_register_title">Create Local Account</string>
+    <string name="auth_guest_title">Play as Guest</string>
+    <string name="auth_guest_subtitle">Your progress, AI difficulty, and achievements are still saved locally on this device.</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_display_name">Display Name</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_guest_name">Guest Nickname (optional)</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_continue_guest">Continue as Guest</string>
+    <string name="btn_go_register">New here? Create an account</string>
+    <string name="btn_go_login">Already have an account? Sign in</string>
+    <string name="btn_switch_to_guest">Or continue as Guest</string>
+
+    <!-- Errors -->
+    <string name="error_username_invalid">Username must be 3–24 letters, numbers, or underscores.</string>
+    <string name="error_password_short">Password must be at least 6 characters.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_username_taken">That username is already registered locally.</string>
+    <string name="error_invalid_credentials">Incorrect username or password.</string>
+    <string name="error_display_name_empty">Please enter a display name.</string>
+
+    <!-- Home & Dashboard -->
+    <string name="home_daily_training">Daily Training Routine</string>
+    <string name="home_recommended_game">AI Recommended Next</string>
+    <string name="home_category_performance">Cognitive Profile</string>
+    <string name="home_recent_achievements">Recent Achievements</string>
+    <string name="home_quick_games">Quick Play</string>
+    <string name="btn_continue_training">Continue Training</string>
+    <string name="btn_start_assessment">Take Brain Assessment</string>
+
+    <!-- Games -->
+    <string name="game_memory_matrix">Memory Matrix</string>
+    <string name="game_memory_desc">Memorize highlighted 2D grid tiles and reproduce the exact pattern before time runs out.</string>
+    <string name="game_memory_cat">Visual Memory</string>
+
+    <string name="game_number_master">Number Master</string>
+    <string name="game_number_desc">Decode algorithmic number sequences and missing-value logic patterns under a timer.</string>
+    <string name="game_number_cat">Logical Reasoning</string>
+
+    <string name="game_reaction_rush">Reaction Rush</string>
+    <string name="game_reaction_desc">Respond the instant the target signal appears—measured precisely in milliseconds.</string>
+    <string name="game_reaction_cat">Reaction Speed</string>
+
+    <string name="game_focus_challenge">Focus Challenge</string>
+    <string name="game_focus_desc">Beat Stroop color-word interference with accessible shape cues and selective attention tasks.</string>
+    <string name="game_focus_cat">Concentration &amp; Focus</string>
+
+    <string name="game_math_sprint">Math Sprint</string>
+    <string name="game_math_desc">Solve rapid arithmetic challenges via multiple choice or direct numeric input.</string>
+    <string name="game_math_cat">Numerical Ability</string>
+
+    <!-- Common Game UI -->
+    <string name="label_score">Score</string>
+    <string name="label_round">Round</string>
+    <string name="label_difficulty">Difficulty</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_timer">Time</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_back_arena">Back to Arena</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_exit">Exit</string>
+    <string name="btn_how_to_play">How to Play</string>
+
+    <!-- Assessment & Analytics -->
+    <string name="assessment_disclaimer">Game-based performance indicators for personal training only — not clinical cognitive assessments or medical diagnoses.</string>
+    <string name="ai_heuristic_note">Difficulty and suggestions use configurable on-device Java heuristics based on your saved gameplay history.</string>
+    <string name="empty_history_title">No Sessions Yet</string>
+    <string name="empty_history_desc">Complete any brain-training game to populate your local analytics and adaptive AI profile.</string>
+
+    <!-- Settings & About -->
+    <string name="title_settings">Settings</string>
+    <string name="title_about">About MindGrid</string>
+    <string name="title_achievements">Achievements</string>
+    <string name="title_history">Game History</string>
+    <string name="title_assessment">Brain Assessment</string>
+    <string name="title_results">Session Summary</string>
+
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="reminder_notification_title">Time for Daily Brain Training</string>
+    <string name="reminder_notification_body">Keep your streak alive! Your personalized 3-game MindGrid routine is ready offline.</string>
+</resources>
