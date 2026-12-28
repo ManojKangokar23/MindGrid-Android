@@ -1,4 +1,4 @@
-# BrainArena – Testing & Verification Report
+# MindGrid – Testing & Verification Report
 
 ## Test Environment
 - **Runner**: Gradle (`gradle :app:testDebugUnitTest`) with **JUnit 4** (`4.13.2`), **Robolectric** (`4.16.1`, `@Config(sdk = {36})`), and **Room Testing (`MigrationTestHelper`)**.

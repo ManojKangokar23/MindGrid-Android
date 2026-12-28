@@ -1,9 +1,9 @@
-# BrainArena – Setup & Build Instructions
+# MindGrid – Setup & Build Instructions
 
 ## Prerequisites
 - **Java Development Kit (JDK)**: JDK 11 or higher (project `sourceCompatibility` and `targetCompatibility` are set to `JavaVersion.VERSION_11`).
 - **Android SDK**: `compileSdk 36` (`minorApiLevel = 1`), `minSdk 26`, `targetSdk 36`.
-- **Network / API Keys**: None required. BrainArena is **100% offline** with no `INTERNET` permission, no Firebase configuration, and no external API keys.
+- **Network / API Keys**: None required. MindGrid is **100% offline** with no `INTERNET` permission, no Firebase configuration, and no external API keys.
 
 ---
 

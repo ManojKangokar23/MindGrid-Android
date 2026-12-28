@@ -1,4 +1,4 @@
-# BrainArena – Development Progress Log
+# MindGrid – Development Progress Log
 
 ## Summary Status
 All planned modules, 5 playable cognitive mini-games, Room database schema, offline adaptive AI engine, custom 2D Canvas analytics charts, adaptive launcher icon, unit/Robolectric test suites, and debug APK compilation have been completed and verified.
@@ -44,3 +44,8 @@ All planned modules, 5 playable cognitive mini-games, Room database schema, offl
 - **Interactive Charts & Rich History Filters**: Added touch-to-inspect tooltips to `LineTrendChartView`, `CategoryBarChartView`, and `RadarChartView`, plus date-range (`All Time`, `Today`, `7 Days`, `30 Days`) and sort modes (`Newest`, `Top Score`, `Accuracy`) in `GameHistoryActivity`.
 - **Tablet / Foldable Support & Audio Polish**: Added `res/layout-sw600dp/activity_main.xml` with `NavigationRailView`, removed portrait lock on game activities with configuration change preservation, added cosine-tapered multi-harmonic envelopes in `SoundFeedbackManager`, and added foreground/background ambient pause/resume in `BrainArenaApplication`.
 - **Room Schema `v1 → v2` Migration**: Added `modeTag` and `(userId, category, playedAt)` index via `MIGRATION_1_2` verified with `MigrationTestHelper`.
+
+### Phase 7: Rebrand & GitHub Preparation
+- Rebranded app name, UI copy, notification text, backup metadata (backward-compatible with earlier backups), and adaptive/monochrome launcher icon to **MindGrid**.
+- Verified 21/21 unit and Robolectric tests (`gradle :app:testDebugUnitTest`), including full cold-start flow.
+- Added MIT `LICENSE`, updated `.gitignore` to exclude signing keys and temporary artifacts, and synced project documentation.

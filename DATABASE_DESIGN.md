@@ -1,6 +1,6 @@
-# BrainArena – Database Design
+# MindGrid – Database Design
 
-BrainArena uses **Room + SQLite** (`BrainArenaDatabase`, version `2`, `exportSchema = true`, schemas exported to `app/schemas/com.brainarena.app.database.BrainArenaDatabase/{1,2}.json`). All user-scoped tables cascade on user deletion (`ForeignKey.CASCADE`).
+MindGrid uses **Room + SQLite** (`BrainArenaDatabase`, version `2`, `exportSchema = true`, schemas exported to `app/schemas/com.brainarena.app.database.BrainArenaDatabase/{1,2}.json`). All user-scoped tables cascade on user deletion (`ForeignKey.CASCADE`).
 
 ---
 

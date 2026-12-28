@@ -1,6 +1,6 @@
-# BrainArena – Offline Adaptive AI Implementation
+# MindGrid – Offline Adaptive AI Implementation
 
-BrainArena implements a deterministic, transparent, strictly offline **Adaptive Intelligence Engine** (`com.brainarena.app.ai.*`) in pure Java—with zero cloud LLM/ML endpoints or hardcoded mock recommendations.
+MindGrid implements a deterministic, transparent, strictly offline **Adaptive Intelligence Engine** (`com.brainarena.app.ai.*`) in pure Java—with zero cloud LLM/ML endpoints or hardcoded mock recommendations.
 
 ---
 

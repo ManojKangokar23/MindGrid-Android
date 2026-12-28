@@ -1,7 +1,7 @@
-# BrainArena – Project Architecture
+# MindGrid – Project Architecture
 
 ## Architectural Pattern
-BrainArena follows **MVVM (Model–View–ViewModel)** backed by a **Repository Layer** and **Room/SQLite** persistence, implemented exclusively in **Java 11** and **Android XML**.
+MindGrid follows **MVVM (Model–View–ViewModel)** backed by a **Repository Layer** and **Room/SQLite** persistence, implemented exclusively in **Java 11** and **Android XML**.
 
 ```
 +-------------------------------------------------------------------+

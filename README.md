@@ -1,6 +1,6 @@
-# BrainArena – Intelligent Brain Training
+# MindGrid – Offline Brain Training
 
-**BrainArena** is a strictly offline, pure **Java** and **XML** Android cognitive training application built as a complete, production-structured MCA Major Project. Every screen, adaptive difficulty calculation, assessment report, 2D analytics chart, and Room/SQLite persistence flow runs 100% locally on the device without network access, cloud services, or external APIs.
+**MindGrid** is a strictly offline, pure **Java** and **XML** Android cognitive training application. Every screen, adaptive difficulty calculation, assessment report, 2D analytics chart, and Room/SQLite persistence flow runs 100% locally on the device without network access, cloud services, or external APIs.
 
 ---
 
@@ -29,7 +29,7 @@
 | Database | Room + SQLite (10 Entities, 9 DAOs, Foreign Keys, Indexes, Exported Schema) |
 | Background Work | AndroidX WorkManager (`DailyReminderWorker`) |
 | Security & Auth | Local PBKDF2-HMAC-SHA256 (`65536` iterations, 16-byte random salt) + SharedPreferences |
-| Build & Testing | Gradle Kotlin DSL (`compileSdk 36`, `minSdk 26`, `targetSdk 36`), JUnit 4, Robolectric 4.14.1 |
+| Build & Testing | Gradle Kotlin DSL (`compileSdk 36`, `minSdk 26`, `targetSdk 36`), JUnit 4, Robolectric 4.16.1 |
 
 ---
 
@@ -41,3 +41,9 @@
 - [Development Progress](DEVELOPMENT_PROGRESS.md)
 - [Testing Report](TESTING_REPORT.md)
 - [Setup & Build Instructions](SETUP_INSTRUCTIONS.md)
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
